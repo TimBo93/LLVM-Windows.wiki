@@ -7,7 +7,7 @@ For this step you need a compiler. [LLC](https://llvm.org/docs/CommandGuide/llc.
 Sadly it is not delivered in the LLVM Setup. Why? I don't know.
 
 ### Getting LLC
-You have two options to get LLC
+You have two options to get LLC for Windows
 1. Trust me and download my precompiled binary from :
 https://github.com/TimBo93/LLVM-Windows/releases/tag/v4.0.1
 
